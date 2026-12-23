@@ -1,0 +1,16 @@
+{
+  "category": "General",
+  "changelog": "",
+  "description": "Endpoints for the Jellify music client, such as an A to Z index of the library.",
+  "guid": "5f2a7c1e-3b8d-4e6a-9c41-0d7e2b6a8f13",
+  "name": "Jellify",
+  "overview": "A to Z letter index",
+  "owner": "jellify",
+  "targetAbi": "12.4.0.0",
+  "timestamp": "2026-12-23T00:00:00.0000000Z",
+  "version": "0.1.0.0",
+  "status": "Active",
+  "autoUpdate": false,
+  "imagePath": "",
+  "assemblies": []
+}
